@@ -59,9 +59,6 @@ class AuthService {  //we use class to create a js object which contains all our
 
 };
 
-async function login() {
-
-}
 const authService = new AuthService();// this is done so that the new object is created in this file and we dont have to create object in every file
 export default authService;
 
