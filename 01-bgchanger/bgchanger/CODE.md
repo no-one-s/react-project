@@ -126,16 +126,16 @@ const colors = {
 }
 
 function App() {
-  const [bcolor, setBgcolor] = useState("bg-gray-500");
+  const [bcolor, setBgcolor] = useState("bg-green-500");
 
   return (
     <>
       <div className={`m-0 p-0 flex h-screen w-screen ${bcolor}`}>
         <div className="m-auto p-3 bg-white rounded-lg">
             
-                {Object.keys(colors).map((color) => (
+                {Object.keys(colors).map((color) => (      
                     <button
-                        key={color}
+                        // key={color}
                         className={`m-1 p-2 ${colors[color]} rounded-lg text-white`}
                         
                         onClick={() => setBgcolor(colors[color])}
@@ -163,13 +163,15 @@ export default App
 ## `src/main.jsx` (`src/main.jsx`)
 
 ```jsx
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { StrictMode } from 'react'// strict mode is a tool for highlighting potential problems in an application. Like Fragment, StrictMode does not render any visible UI. It activates additional checks and warnings for its descendants.
+// StrictMode checks are run in development mode only; they do not impact the production build.
+//  fragment is a common pattern in React that lets you group a list of children without adding extra nodes to the DOM. It is useful when you want to return multiple elements from a component's render method without wrapping them in an additional DOM element like a div.
+import { createRoot } from 'react-dom/client' // createRoot is a method provided by ReactDOM that creates a root for rendering a React application. It is used to initialize the rendering process and manage the lifecycle of the React components within that root.
 import './index.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+  <StrictMode>//* we are using it here for only development mode in production mode it will not be used and it will not impact the production build. as it load page twice on every render and state changes and compare both versions to find inconsistencies. in development mode to check for any potential problems in the application. 
     <App />
   </StrictMode>,
 )
