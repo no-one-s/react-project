@@ -5,7 +5,7 @@ const currlist = ['a', 'x', 's']
 
 function InputBox({ label, currency, money }) {
   return (
-    <div className={`${css} bg-gray-200 border-2 border-mauve-700 rounded-xl w-1/3 p-2 m-2`}>
+    <div className={` bg-gray-200 border-2 border-mauve-700 rounded-xl w-1/3 p-2 m-2`}>
       <div className='text-shadow-taupe-500 text-xs'>{label}</div>
       <div className='flex justify-between items-center'>
         <div>{currency}</div>

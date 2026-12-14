@@ -71,3 +71,4 @@ export default function Header() {
         </header>
     );
 }
+// Link tag is used as replacement of a tag . a tag causes page reload so we use link insted
